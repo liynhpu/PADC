@@ -6,7 +6,8 @@ __pycache__/
 samples/
 Dependency/DFLSemi_data/
 
-# IDE / OS
+# Tool / IDE / OS
+.workbuddy/
 .idea/
 .vscode/
 .DS_Store
